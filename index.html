@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Regina Sembiring — Visual, Brand &amp; Motion Designer</title>
+  <meta name="description" content="Regina Sembiring is an Indonesia-based visual product, brand and motion designer. New portfolio coming soon.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f4f1ec;
+      --ink: #1b1a18;
+      --muted: #77726a;
+      --line: #d9d3c9;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Inter", system-ui, -apple-system, sans-serif;
+      font-size: 15px;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      padding: clamp(24px, 5vw, 56px);
+    }
+    header, footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      color: var(--muted);
+      font-size: 13px;
+      letter-spacing: 0.02em;
+    }
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 64px 0;
+    }
+    h1 {
+      font-family: "Instrument Serif", Georgia, serif;
+      font-weight: 400;
+      font-size: clamp(56px, 11vw, 168px);
+      line-height: 0.92;
+      letter-spacing: -0.02em;
+    }
+    h1 em { font-style: italic; color: var(--muted); }
+    .role {
+      margin-top: 28px;
+      max-width: 34ch;
+      font-size: clamp(16px, 1.6vw, 19px);
+    }
+    .status {
+      margin-top: 12px;
+      color: var(--muted);
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 28px;
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      max-width: 560px;
+    }
+    nav a {
+      color: var(--ink);
+      text-decoration: none;
+      font-weight: 500;
+      border-bottom: 1px solid transparent;
+      transition: border-color .2s ease;
+    }
+    nav a:hover, nav a:focus-visible { border-color: var(--ink); }
+  </style>
+</head>
+<body>
+  <header>
+    <span>visualregina</span>
+    <span>Indonesia</span>
+  </header>
+
+  <main>
+    <h1>Regina<br><em>Sembiring</em></h1>
+    <p class="role">Visual product, brand &amp; motion designer, typographer and illustrator.</p>
+    <p class="status">A new portfolio is on its way.</p>
+    <nav aria-label="Contact">
+      <a href="https://www.behance.net/malaikatkacang" target="_blank" rel="noopener">Behance</a>
+      <a href="https://www.linkedin.com/in/visualregina" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:malaikatkacang@gmail.com">Email</a>
+    </nav>
+  </main>
+
+  <footer>
+    <span>&copy; <span id="y">2026</span> Regina Sembiring</span>
+  </footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
